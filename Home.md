@@ -38,7 +38,7 @@ Artificial Neural Networks (ANN) for the prediction of impact site using
 computational intelligence.
 
 
-![Experimental_setup](uploads/896136a5b3462316ca6ed12afc08b128/Experimental_setup.png)
+![Experimental_setup](https://github.com/average-engineer/impact-location-prediction-using-ann/blob/master/Report/Images/Experimental%20setup.png)
 
 
 ## Methods
@@ -58,7 +58,7 @@ optimisation of the selected model was then performed by balancing the
 data in each quadrant for training the neural network. This workflow is
 depicted in the flowchart below
 
-![Flowchart](uploads/92aa16276fd87099282cc40dbaf85563/Flowchart.png)
+![Flowchart](https://github.com/average-engineer/impact-location-prediction-using-ann/blob/master/Report/Images/Flowchart.png)
 
 ### Data preprocessing
 
@@ -166,9 +166,9 @@ models, indicating a high accuracy of impact location prediction using
 the selected CNN model (built on single CNN to predict both the X and Y
 coordinates).
 
-![Single_CNN_prediction](uploads/5622c4ece49ad0c9520705f04a8b3edb/Single_CNN_prediction.png)
+![Single_CNN_prediction](https://github.com/average-engineer/impact-location-prediction-using-ann/blob/master/Report/Images/Single%20CNN%20prediction.png)
 
-![Double_CNN_prediction](uploads/3e330b777dc7b2ca6be7f561522fbd91/Double_CNN_prediction.png)
+![Double_CNN_prediction](https://github.com/average-engineer/impact-location-prediction-using-ann/blob/master/Report/Images/Double%20CNN%20prediction.png)
 
 The robustness check was carried out on the better performing CNN (with
 single NN architecture). Using balanced data as well as data with
